@@ -53,6 +53,57 @@
   </div>
 </section>
 
+<!-- ĐĂNG KÝ GÓI ÔN TẬP HỌC KỲ MIỄN PHÍ -->
+<section class="bg-white semester-signup-section">
+  <div class="wrap-narrow">
+    <details class="semester-signup" id="dang-ky-on-tap">
+      <summary>
+        <span class="semester-signup-dot" aria-hidden="true"></span>
+        Đăng ký gói ôn tập học kỳ miễn phí
+      </summary>
+      <div class="semester-signup-panel">
+        <div class="semester-signup-copy">
+          <div class="eyebrow">Tặng phụ huynh và học sinh</div>
+          <h2>Nhận gói ôn tập phù hợp với lớp của con</h2>
+          <p>Ba mẹ điền thông tin bên dưới. Đội ngũ Camkey English sẽ liên hệ và gửi hướng dẫn nhận tài liệu ôn tập học kỳ miễn phí phù hợp với khối lớp của con.</p>
+        </div>
+        <form class="lead-form semester-signup-form" name="dang-ky-goi-on-tap-hoc-ki" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="cam-on.html">
+          <input type="hidden" name="form-name" value="dang-ky-goi-on-tap-hoc-ki">
+          <input type="hidden" name="nguon-dang-ky" value="Kho tài nguyên maithom.vn">
+          <input type="hidden" name="email-nhan-thong-bao" value="academic.camkeyenglish@gmail.com">
+          <p class="form-honeypot"><label>Bỏ trống nếu bạn là người thật: <input name="bot-field"></label></p>
+
+          <label for="phu-huynh-hoten">Tên phụ huynh</label>
+          <input type="text" id="phu-huynh-hoten" name="ten-phu-huynh" autocomplete="name" placeholder="Nhập họ và tên phụ huynh" required>
+
+          <label for="phu-huynh-sdt">Số điện thoại</label>
+          <input type="tel" id="phu-huynh-sdt" name="so-dien-thoai" autocomplete="tel" inputmode="tel" pattern="[0-9+ .()-]{9,15}" placeholder="Ví dụ: 0924 135 222" required>
+
+          <label for="hoc-sinh-hoten">Tên con</label>
+          <input type="text" id="hoc-sinh-hoten" name="ten-con" placeholder="Nhập họ và tên của con" required>
+
+          <label for="hoc-sinh-lop">Lớp</label>
+          <select id="hoc-sinh-lop" name="lop" required>
+            <option value="">Chọn lớp của con</option>
+            <option value="Lớp 1">Lớp 1</option>
+            <option value="Lớp 2">Lớp 2</option>
+            <option value="Lớp 3">Lớp 3</option>
+            <option value="Lớp 4">Lớp 4</option>
+            <option value="Lớp 5">Lớp 5</option>
+            <option value="Lớp 6">Lớp 6</option>
+            <option value="Lớp 7">Lớp 7</option>
+            <option value="Lớp 8">Lớp 8</option>
+            <option value="Lớp 9">Lớp 9</option>
+          </select>
+
+          <button type="submit" class="btn semester-submit">Gửi đăng ký nhận tài liệu miễn phí</button>
+          <p class="semester-privacy">Thông tin chỉ được sử dụng để gửi tài liệu và hỗ trợ phụ huynh, không chia sẻ cho bên thứ ba.</p>
+        </form>
+      </div>
+    </details>
+  </div>
+</section>
+
 <!-- 2. DANH SÁCH TÀI NGUYÊN -->
 <section class="bg-cream">
   <div class="wrap">
