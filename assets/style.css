@@ -154,6 +154,26 @@ nav.main-nav {
 nav.main-nav a { color: var(--ink); }
 nav.main-nav a:hover { color: var(--terracotta-dark); text-decoration: none; }
 nav.main-nav a.active { color: var(--terracotta-dark); border-bottom: 2px solid var(--terracotta); padding-bottom: 4px; }
+nav.main-nav a[href$="tai-nguyen.html"] { position: relative; }
+nav.main-nav a[href$="tai-nguyen.html"]::after {
+  content: "Mới";
+  position: absolute;
+  top: -17px;
+  right: -17px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  color: #fff;
+  background: #e34b35;
+  box-shadow: 0 0 0 0 rgba(227,75,53,.55);
+  font-size: 9px;
+  font-weight: 800;
+  line-height: 1.4;
+  animation: resourcePulse 1.35s ease-in-out infinite;
+}
+@keyframes resourcePulse {
+  0%,100% { transform: scale(1); opacity: 1; box-shadow: 0 0 0 0 rgba(227,75,53,.5); }
+  50% { transform: scale(1.12); opacity: .82; box-shadow: 0 0 0 7px rgba(227,75,53,0); }
+}
 .nav-cta { flex-shrink: 0; }
 .nav-toggle { display: none; }
 .hamburger { display: none; }
@@ -228,6 +248,12 @@ nav.main-nav a.active { color: var(--terracotta-dark); border-bottom: 2px solid 
 .card .icon { font-size: 28px; margin-bottom: 10px; display: block; }
 .card h3 { margin-bottom: 8px; }
 .card p { color: var(--muted); font-size: 15px; margin-bottom: 0; }
+.resource-feature-card { grid-column: 1 / -1; position: relative; overflow: hidden; border: 2px solid rgba(217,108,74,.35); background: linear-gradient(145deg,#fff,#fff8f4); }
+.new-resource-badge { display: inline-block; margin-bottom: 12px; padding: 5px 10px; border-radius: 999px; color: #fff; background: #e34b35; font-size: 10px; font-weight: 800; letter-spacing: .08em; animation: resourcePulse 1.35s ease-in-out infinite; }
+.grade-download-grid { display: grid; grid-template-columns: repeat(9,minmax(74px,1fr)); gap: 9px; }
+.grade-download-grid .btn { padding-left: 10px; padding-right: 10px; text-align: center; }
+@media (max-width: 900px) { .grade-download-grid { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@media (max-width: 560px) { .grade-download-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } nav.main-nav a[href$="tai-nguyen.html"]::after { top: 4px; right: 2px; } }
 
 .pill-list { display: flex; flex-wrap: wrap; gap: 10px; }
 .pill {
